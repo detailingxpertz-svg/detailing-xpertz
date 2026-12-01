@@ -77,7 +77,7 @@ export default function AboutPage() {
             Our Signature <span className="text-gradient-red">Service Capabilities</span>
           </h2>
           <p style={{ maxWidth: "700px", margin: "0 auto 60px" }}>
-            From exterior invisible shields to deep interior sanitization and paintless dent repair.
+            Explore paint protection, detailing, upgrades, bodywork, and vehicle maintenance.
           </p>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "28px", textAlign: "left" }}>

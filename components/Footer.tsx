@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ADDRESS, BRAND_NAME, EMAIL, MAPS_URL, PHONE, PHONE_HREF, PHONE_SECONDARY, WHATSAPP_HREF } from "@/lib/data";
+import { ADDRESS, BRAND_NAME, EMAIL, MAPS_URL, PHONE, PHONE_HREF, PHONE_SECONDARY, services, WHATSAPP_HREF } from "@/lib/data";
 import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "./Icons";
 
 export default function Footer() {
@@ -37,6 +37,7 @@ export default function Footer() {
             <ul className="footer-list">
               <li><Link href="/">Home</Link></li>
               <li><Link href="/about">About Us</Link></li>
+              <li><Link href="/areas">Areas We Serve</Link></li>
               <li><Link href="/gallery">Gallery / Projects</Link></li>
               <li><Link href="/contact">Contact Studio</Link></li>
               <li><Link href="/book-your-cars">Book Inspection</Link></li>
@@ -48,15 +49,11 @@ export default function Footer() {
           <div>
             <h4>Signature Services</h4>
             <ul className="footer-list">
-              <li><Link href="/services/ppf">Paint Protection Film (PPF)</Link></li>
-              <li><Link href="/services/ceramic">Ceramic &amp; Graphene 10H</Link></li>
-              <li><Link href="/services/detailing">Deep Luxury Detailing</Link></li>
-              <li><Link href="/services/polishing">Paint Correction &amp; Polish</Link></li>
-              <li><Link href="/services/window-tint">Ceramic Sun Tint Film</Link></li>
-              <li><Link href="/services/windshield-protection">Windshield Armor</Link></li>
-              <li><Link href="/services/pdr">Paintless Dent Repair (PDR)</Link></li>
-              <li><Link href="/services/waterless-car-wash">Waterless Eco Wash</Link></li>
-              <li><Link href="/services/house-ppf">Architectural Home PPF</Link></li>
+              {services.map((service) => (
+                <li key={service.slug}>
+                  <Link href={`/services/${service.slug}`}>{service.title}</Link>
+                </li>
+              ))}
             </ul>
           </div>
 

@@ -82,34 +82,16 @@ export default async function ServiceDetailPage({ params }: Props) {
         <div className="wrap">
           <div style={{ display: "grid", gridTemplateColumns: "1.2fr 0.8fr", gap: "60px", alignItems: "center" }}>
             <div>
-              <span className="section-tag">COMPREHENSIVE SPECIFICATION</span>
+              <span className="section-tag">SERVICE OVERVIEW</span>
               <h2 style={{ marginBottom: 20 }}>
-                Precision Engineering for <span className="text-gradient-red">{service.title}</span>
+                About <span className="text-gradient-red">{service.title}</span>
               </h2>
               <p style={{ fontSize: "18px", lineHeight: "1.7", color: "#d2d2dd", marginBottom: "24px" }}>
                 {service.desc}
               </p>
-              <p style={{ fontSize: "16px", lineHeight: "1.7", color: "#a0a0ab", marginBottom: "30px" }}>
-                At our Vadodara studio, every application is conducted under high CRI surgical inspection lighting inside our climate-controlled dust-free bays. We maintain the highest standards of preparation, edge-tucking, and curing.
-              </p>
-
-              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px", margin: "30px 0" }}>
-                <div style={{ background: "var(--surface-card)", padding: "20px", borderRadius: "10px", border: "1px solid var(--surface-border)" }}>
-                  <div style={{ color: "var(--red)", marginBottom: "6px" }}><svg width="22" height="22" viewBox="0 0 24 24" fill="var(--red)"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
-                  <strong style={{ display: "block", color: "#fff", marginBottom: "4px" }}>Warranty Guaranteed</strong>
-                  <span style={{ fontSize: "13px", color: "#999" }}>Backed by authentic manufacturer warranty certification.</span>
-                </div>
-
-                <div style={{ background: "var(--surface-card)", padding: "20px", borderRadius: "10px", border: "1px solid var(--surface-border)" }}>
-                  <div style={{ color: "var(--red)", marginBottom: "6px" }}><svg width="22" height="22" viewBox="0 0 24 24" fill="var(--red)"><path d="M19 3H5L2 9l10 12L22 9l-3-6z"/></svg></div>
-                  <strong style={{ display: "block", color: "#fff", marginBottom: "4px" }}>Zero Orange Peel</strong>
-                  <span style={{ fontSize: "13px", color: "#999" }}>Optical clarity that amplifies factory metallic flake and gloss.</span>
-                </div>
-              </div>
-
               <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", marginTop: "20px" }}>
                 <Link href="/book-your-cars" className="btn">
-                  SCHEDULE BAY INSPECTION
+                  BOOK AN APPOINTMENT
                 </Link>
                 <a href={PHONE_HREF} className="btn outline">
                   CALL {PHONE}
@@ -138,10 +120,10 @@ export default async function ServiceDetailPage({ params }: Props) {
               Request a Quote for <span className="text-gradient-red">{service.title}</span>
             </h2>
             <p>
-              Share your vehicle model and requirements. Our detailing consultants will provide you with an itemized estimate, turnaround time, and warranty options.
+              Share your vehicle model and requirements. Our detailing consultants will provide you with an itemized estimate, and estimated turnaround time.
             </p>
           </div>
-          <div style={{ width: "100%", maxWidth: "460px", marginLeft: "auto" }}><HeroWhatsAppForm /></div>
+          <div style={{ width: "100%", maxWidth: "460px", marginLeft: "auto" }}><HeroWhatsAppForm initialService={service.title} /></div>
         </div>
       </section>
     </div>

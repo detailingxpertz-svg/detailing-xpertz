@@ -1,0 +1,85 @@
+import Image from "next/image";
+import Link from "next/link";
+import { areaDirections, areaPath, type Area, type Service } from "@/lib/areas";
+import { editorialPage, overviewSections, serviceSections } from "@/lib/area-content";
+import { MAPS_URL, services, WHATSAPP_HREF } from "@/lib/data";
+import styles from "./areas.module.css";
+
+export function AreaActions({ area, service }: { area?: Area; service?: Service }) {
+  const inquiry = [service?.title, area?.name].filter(Boolean).join(" for ");
+  const whatsapp = inquiry
+    ? `${WHATSAPP_HREF}?text=${encodeURIComponent(`Hi, I'd like to discuss ${inquiry} at your Vadodara studio.`)}`
+    : WHATSAPP_HREF;
+
+  return (
+    <div className={styles.actions}>
+      <a className="btn" href={whatsapp} target="_blank" rel="noreferrer">Request a quote</a>
+      <a className="btn outline" href={area ? areaDirections(area) : MAPS_URL} target="_blank" rel="noreferrer">
+        {area ? `Directions from ${area.name}` : "Directions to the studio"}
+      </a>
+    </div>
+  );
+}
+
+export function AreaMedia({ path, service }: { path: string; service?: Service }) {
+  const media = editorialPage(path)?.media;
+  const images = media?.images ?? [{
+    src: `/images/${service?.img ?? "section-bg-facility.jpg"}`,
+    alt: service ? `Illustration for ${service.title}` : "Automotive studio illustration",
+    caption: service ? "Service illustration" : "Studio illustration",
+  }];
+  const video = media?.video;
+
+  return (
+    <section className={styles.media} aria-label="Photos and video">
+      <h2>Photos and video</h2>
+      <div className={styles.mediaGrid}>
+        {images.map((image) => (
+          <figure key={image.src}>
+            <Image src={image.src} alt={image.alt} width={960} height={540} sizes="(max-width: 700px) 100vw, 640px" />
+            {image.caption && <figcaption>{image.caption}</figcaption>}
+          </figure>
+        ))}
+        {video && (
+          <figure>
+            <video controls playsInline preload="none" src={video.src} poster={video.poster} aria-label={video.description ?? "Service video"}>
+              {video.captions && <track kind="captions" src={video.captions} srcLang="en" label="English" default />}
+            </video>
+            {video.description && <figcaption>{video.description}</figcaption>}
+          </figure>
+        )}
+      </div>
+    </section>
+  );
+}
+
+export function AreaReading({ path, area, service }: { path: string; area?: Area; service?: Service }) {
+  const sections = editorialPage(path)?.sections ?? (
+    area && service ? serviceSections(area, service) : overviewSections(area)
+  );
+
+  return (
+    <div className={styles.reading} data-area-guide>
+      {sections.map(({ title, paragraphs }) => (
+        <section key={title}>
+          <h2>{title}</h2>
+          {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </section>
+      ))}
+    </div>
+  );
+}
+
+export function AreaFooter({ area, current }: { area: Area; current?: Service }) {
+  return (
+    <footer className={styles.areaFooter} aria-label={`Service links for ${area.name}`}>
+      <h2>Services for {area.name}</h2>
+      <ul>
+        {area.overview && current && <li><Link href={areaPath(area)}>{area.name} overview</Link></li>}
+        {services.filter((service) => service.slug !== current?.slug).map((service) => (
+          <li key={service.slug}><Link href={areaPath(area, service)}>{service.title}</Link></li>
+        ))}
+      </ul>
+    </footer>
+  );
+}

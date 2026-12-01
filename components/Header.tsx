@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { navServices, PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/lib/data";
+import { services, PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/lib/data";
 
 export default function Header() {
   const [sticky, setSticky] = useState(false);
@@ -37,9 +37,9 @@ export default function Header() {
           <div className="dd">
             <Link href="/#services" className="dd-label" onClick={close}>Services</Link>
             <div className="dd-menu">
-              {navServices.map((s) => (
+              {services.map((s) => (
                 <Link key={s.slug} href={`/services/${s.slug}`} onClick={close}>
-                  <span>{s.label}</span>
+                  <span>{s.title}</span>
                   <span style={{ color: "var(--red)", fontSize: "12px" }}>→</span>
                 </Link>
               ))}

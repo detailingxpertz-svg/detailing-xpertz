@@ -1,22 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import { services } from "@/lib/data";
 
-const SERVICE_OPTIONS = [
-  "Paint Protection Film (PPF)",
-  "10H Ceramic & Graphene Coating",
-  "Deep Interior & Exterior Detailing",
-  "Paint Correction & Polishing",
-  "Ceramic Sun Film / Heat Tint",
-  "Windshield Protection Film",
-  "Paintless Dent Removal (PDR)",
-  "Full Transformation Package"
-];
-
-export default function HeroWhatsAppForm() {
+export default function HeroWhatsAppForm({ initialService = services[0].title }: { initialService?: string }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [service, setService] = useState(SERVICE_OPTIONS[0]);
+  const [service, setService] = useState(initialService);
   const [notes, setNotes] = useState("");
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -86,9 +76,9 @@ Sent via detailingxpertz.com VIP Quote Form`;
             onChange={(e) => setService(e.target.value)}
             style={{ fontSize: "13px", padding: "7px 11px" }}
           >
-            {SERVICE_OPTIONS.map((opt) => (
-              <option key={opt} value={opt}>
-                {opt}
+            {services.map((option) => (
+              <option key={option.slug} value={option.title}>
+                {option.title}
               </option>
             ))}
           </select>
