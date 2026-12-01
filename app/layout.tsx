@@ -11,9 +11,9 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Detailing Xpertz | Ultra-Luxury Car Detailing & PPF",
+  title: "Detailing Xpertz | Car Detailing, Upgrades & Service in Vadodara",
   description:
-    "Detailing Xpertz - Vadodara's premier automotive detailing studio. Certified TPU PPF, 10H Ceramic Coating & Paint Correction.",
+    "Book car coatings, PPF, Garware Suncontrol sun film, accessories, lighting and audio upgrades, bodywork, mechanical service, or cleaning in Vadodara.",
   icons: {
     icon: [
       { url: "/favicon.ico" },

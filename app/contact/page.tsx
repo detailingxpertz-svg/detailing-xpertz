@@ -6,7 +6,7 @@ import { MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icon
 
 export const metadata = {
   title: `Contact Us | ${BRAND_NAME} - Vadodara Detailing Studio`,
-  description: `Contact ${BRAND_NAME} located at Vasna - Bhayli Road, Vadodara. Call ${PHONE} or WhatsApp us for instant quote on PPF, Ceramic Coating and Detailing.`,
+  description: `Contact ${BRAND_NAME} located at Vasna - Bhayli Road, Vadodara. Call ${PHONE} or message us on WhatsApp for a service quote.`,
 };
 
 export default function ContactPage() {
@@ -23,7 +23,7 @@ export default function ContactPage() {
               Contact <span className="text-gradient-red">{BRAND_NAME}</span>
             </h1>
             <p style={{ maxWidth: 650, margin: "0 auto", fontSize: "18px" }}>
-              Have questions about TPU PPF packages, ceramic warranties, or car drop-off schedules? Our detailing specialists in Vadodara are here to help.
+              Get in touch for a quote, to discuss options for your vehicle, or to arrange a drop-off at our Vadodara studio.
             </p>
           </div>
 

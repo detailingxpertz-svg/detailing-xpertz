@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { guideFor } from "@/lib/area-service-guides";
+import { servicePageSections } from "@/lib/service-page-content";
+import readingStyles from "@/app/areas/areas.module.css";
 import HeroWhatsAppForm from "@/components/HeroWhatsAppForm";
 import { BRAND_NAME, PHONE, PHONE_HREF, services, WHATSAPP_HREF } from "@/lib/data";
 
@@ -18,8 +21,10 @@ export async function generateMetadata({ params }: Props) {
   if (!service) return { title: "Service Not Found" };
 
   return {
-    title: `${service.title} | ${BRAND_NAME}`,
-    description: service.desc,
+    title: `${service.title} in Vadodara | ${BRAND_NAME}`,
+    description: `${service.desc} Book at ${BRAND_NAME} in Vasna–Bhayli, Vadodara.`,
+    keywords: guideFor(service).terms.map((term) => `${term} in Vadodara`),
+    alternates: { canonical: `https://detailingxpertz.com/services/${service.slug}` },
   };
 }
 
@@ -31,7 +36,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   return (
     <div className="service-page" style={{ paddingTop: 90 }}>
       {/* Hero Section */}
-      <section style={{ position: "relative", minHeight: "80vh", display: "flex", alignItems: "flex-end", overflow: "hidden", background: "#050507" }}>
+      <section className="service-hero" style={{ position: "relative", minHeight: "80vh", display: "flex", alignItems: "flex-end", overflow: "hidden", background: "#050507" }}>
         {service.video ? (
           <video
             autoPlay
@@ -54,25 +59,30 @@ export default async function ServiceDetailPage({ params }: Props) {
         <div className="hero-vignette" />
 
         <div className="hero-content">
-          <div className="hero-badge">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="#ff525a"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg> <span>{BRAND_NAME} SIGNATURE EXCELLENCE</span>
-          </div>
-          <h1>
-            {service.title.split(" ")[0]}{" "}
-            <strong className="text-gradient-red">
-              {service.title.split(" ").slice(1).join(" ")}
-            </strong>
-          </h1>
-          <p style={{ maxWidth: 720, fontSize: "20px", color: "#e5e5eb" }}>
-            {service.tagline}
-          </p>
-          <div className="hero-actions">
-            <Link href="/book-your-cars" className="btn">
-              BOOK SERVICE SLOT <span className="arrow">→</span>
-            </Link>
-            <a href={WHATSAPP_HREF} target="_blank" rel="noreferrer" className="btn outline">
-              WHATSAPP INQUIRY
-            </a>
+          <div className="hero-split-grid">
+            <div>
+              <div className="hero-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#ff525a"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg> <span>{BRAND_NAME} SIGNATURE EXCELLENCE</span>
+              </div>
+              <h1>
+                {service.title.split(" ")[0]}{" "}
+                <strong className="text-gradient-red">
+                  {service.title.split(" ").slice(1).join(" ")}
+                </strong>
+              </h1>
+              <p style={{ maxWidth: 720, fontSize: "20px", color: "#e5e5eb" }}>
+                {service.tagline}
+              </p>
+              <div className="hero-actions">
+                <Link href="/book-your-cars" className="btn">
+                  BOOK SERVICE SLOT <span className="arrow">→</span>
+                </Link>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noreferrer" className="btn outline">
+                  WHATSAPP INQUIRY
+                </a>
+              </div>
+            </div>
+            <HeroWhatsAppForm key={service.slug} initialService={service.title} />
           </div>
         </div>
       </section>
@@ -111,21 +121,16 @@ export default async function ServiceDetailPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Quote & Consultation Section */}
-      <section className="contact-section">
-        <div className="contact-grid">
-          <div className="contact-info">
-            <span className="section-tag">CUSTOM ESTIMATE</span>
-            <h2 style={{ marginBottom: 20 }}>
-              Request a Quote for <span className="text-gradient-red">{service.title}</span>
-            </h2>
-            <p>
-              Share your vehicle model and requirements. Our detailing consultants will provide you with an itemized estimate, and estimated turnaround time.
-            </p>
-          </div>
-          <div style={{ width: "100%", maxWidth: "460px", marginLeft: "auto" }}><HeroWhatsAppForm initialService={service.title} /></div>
+      <div className="wrap">
+        <div className={readingStyles.reading} data-service-guide>
+          {servicePageSections(service).map(({ title, paragraphs }) => (
+            <section key={title}>
+              <h2>{title}</h2>
+              {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            </section>
+          ))}
         </div>
-      </section>
+      </div>
     </div>
   );
 }

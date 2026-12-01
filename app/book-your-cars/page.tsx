@@ -4,7 +4,7 @@ import { ADDRESS, BRAND_NAME, MAPS_URL, PHONE, PHONE_HREF, WHATSAPP_HREF } from 
 
 export const metadata = {
   title: `Book Your Car's Detailing Slot | ${BRAND_NAME} Vadodara`,
-  description: `Reserve your VIP bay inspection and detailing slot at ${BRAND_NAME}. PPF installation, Ceramic Coating, and Paint Restoration.`,
+  description: `Request an appointment for detailing, coatings, upgrades, bodywork, or vehicle maintenance at ${BRAND_NAME} in Vadodara.`,
 };
 
 export default function BookPage() {

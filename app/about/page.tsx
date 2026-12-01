@@ -4,7 +4,7 @@ import { ADDRESS, BRAND_NAME, MAPS_URL, PHONE, PHONE_HREF, services, WHATSAPP_HR
 
 export const metadata = {
   title: `About Us | ${BRAND_NAME} - Luxury Car Detailing Studio`,
-  description: `Learn about ${BRAND_NAME} in Vadodara, Gujarat. Master certified installers for TPU Paint Protection Film (PPF), 10H Ceramic Coating, and Paint Correction.`,
+  description: `Explore car detailing, paint protection, upgrades, bodywork, and maintenance at ${BRAND_NAME} in Vadodara.`,
 };
 
 export default function AboutPage() {
@@ -34,7 +34,7 @@ export default function AboutPage() {
             About <span className="text-gradient-red">{BRAND_NAME}</span>
           </h1>
           <p style={{ fontSize: "20px", maxWidth: "800px", lineHeight: "1.6", marginBottom: "35px", color: "#e2e2ec" }}>
-            Established with a passion for automotive excellence, {BRAND_NAME} is Vadodara&#39;s premier car care and paint protection studio. We specialize in optical-clarity TPU Paint Protection Films, 10H Ceramic and Graphene Nano-Coatings, surgical Paint Correction, and high heat-rejection Sun Films.
+            {BRAND_NAME} is a car care studio on Vasna–Bhayli Main Road in Vadodara. We offer paint protection, coatings, Garware Suncontrol sun film, cabin and accessory upgrades, denting &amp; painting, mechanical work, and routine car care.
           </p>
 
           <ul style={{ marginBottom: "35px", display: "grid", gap: "16px", fontSize: "16px" }}>

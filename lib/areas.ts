@@ -25,7 +25,7 @@ export type Area = (typeof areas)[number];
 export type Service = (typeof services)[number];
 
 export function areaPath(area: Area, service?: Service) {
-  return service ? `/areas/${area.slug}/${service.slug}` : `/areas/${area.slug}`;
+  return service ? `/${service.slug}-in-${area.slug}/` : `/${area.slug}`;
 }
 
 export function getArea(slug: string) {

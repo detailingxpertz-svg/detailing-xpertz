@@ -1,19 +1,33 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { areas, areaPath, getArea } from "@/lib/areas";
+import { areas, areaPath, getArea, getAreaService } from "@/lib/areas";
+import { services } from "@/lib/data";
+import AreaServicePage, { areaServiceMetadata } from "@/app/areas/AreaServicePage";
 import { editorialPage, overviewKeywords } from "@/lib/area-content";
-import { AreaActions, AreaFooter, AreaMedia, AreaReading } from "../AreaPage";
-import styles from "../areas.module.css";
+import { AreaActions, AreaFooter, AreaMedia, AreaReading } from "@/app/areas/AreaPage";
+import styles from "@/app/areas/areas.module.css";
 
 type Props = { params: Promise<{ area: string }> };
 
 export function generateStaticParams() {
-  return areas.filter((area) => area.overview).map(({ slug }) => ({ area: slug }));
+  return areas.flatMap((area) => [
+    ...(area.overview ? [{ area: area.slug }] : []),
+    ...services.map((service) => ({ area: areaPath(area, service).slice(1, -1) })),
+  ]);
+}
+
+async function getPage(params: Props["params"]) {
+  const { area: slug } = await params;
+  const [serviceSlug, areaSlug] = slug.split("-in-");
+  const area = getArea(areaSlug ?? slug);
+  const service = areaSlug ? getAreaService(serviceSlug) : undefined;
+  if (!area || (areaSlug ? !service || areaPath(area, service) !== `/${slug}/` : !area.overview)) notFound();
+  return { area, service };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const area = getArea((await params).area);
-  if (!area?.overview) notFound();
+  const { area, service } = await getPage(params);
+  if (service) return areaServiceMetadata(area, service);
   const path = areaPath(area);
   return {
     title: `Car Detailing & Service for ${area.name} | Detailing Xpertz`,
@@ -25,8 +39,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function AreaOverviewPage({ params }: Props) {
-  const area = getArea((await params).area);
-  if (!area?.overview) notFound();
+  const { area, service } = await getPage(params);
+  if (service) return <AreaServicePage area={area} service={service} />;
   const path = areaPath(area);
 
   return (

@@ -16,9 +16,9 @@ type EditorialPage = {
   index?: true;
 };
 
-// Keys are the public pathname, such as "/areas/anand/ppf".
+// Keys are the public pathname, such as "/ppf-in-anand/".
 const editorialPages: Record<string, EditorialPage> = {
-  "/areas/bhayli/ceramic": { sections: bhayliCeramic, index: true },
+  "/ceramic-in-bhayli/": { sections: bhayliCeramic, index: true },
 };
 
 export function editorialPage(path: string) {

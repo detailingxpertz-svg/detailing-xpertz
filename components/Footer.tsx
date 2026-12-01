@@ -17,7 +17,7 @@ export default function Footer() {
               className="footer-logo-img"
             />
             <p style={{ color: "#a4a4b4", lineHeight: 1.7, fontSize: "14px" }}>
-              Gujarat&#39;s premier automotive detailing studio. Certified installers for ultra-gloss TPU Paint Protection Film (PPF), 10H Ceramic &amp; Graphene coatings, and precision paint restoration.
+              Car detailing, paint protection, upgrades, bodywork, and vehicle maintenance at our Vasna–Bhayli studio in Vadodara.
             </p>
             <p style={{ marginTop: 20 }}>
               <a
@@ -47,7 +47,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4>Signature Services</h4>
+            <h4>Car Services</h4>
             <ul className="footer-list">
               {services.map((service) => (
                 <li key={service.slug}>

@@ -28,15 +28,15 @@ export default function Home() {
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="#ff525a" style={{ display: "inline-block" }}>
                   <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
                 </svg>
-                <span>VADODARA&#39;S PREMIER STUDIO • CAR DETAILING &amp; PPF</span>
+                <span>CAR CARE IN VADODARA</span>
               </div>
 
               <h1>
-                MAKE YOUR CAR <strong>ULTRA LUXURY</strong>
+                DETAIL, PROTECT &amp; <strong>UPGRADE YOUR CAR</strong>
               </h1>
 
               <p style={{ maxWidth: 620, fontSize: "clamp(16px, 1.4vw, 20px)", lineHeight: 1.55, color: "#e5e5eb" }}>
-                Certified master installers in <strong>Paint Protection Film (PPF)</strong>, <strong>10H Ceramic Coating</strong>, and <strong>Showroom Paint Correction</strong> for luxury vehicles in Vadodara.
+                Book coatings, paint protection film, Garware Suncontrol sun film, car upgrades, bodywork, mechanical service, or cleaning at our Vasna–Bhayli studio.
               </p>
 
               <div className="hero-actions" style={{ marginTop: 28 }}>
@@ -98,10 +98,10 @@ export default function Home() {
         <div className="section-head">
           <span className="section-tag">ELITE AUTOMOTIVE SERVICES</span>
           <h2>
-            Signature Detailing &amp; <span className="text-gradient-red">Protection Expertise</span>
+            Explore Our <span className="text-gradient-red">Car Services</span>
           </h2>
           <p>
-            Engineered precision, surgical paint correction, and industry-leading protective films tailored for automotive perfectionists.
+            From paint protection and rubbing &amp; polishing to audio upgrades, denting &amp; painting, general service, and interior deep cleaning.
           </p>
         </div>
 
@@ -272,29 +272,29 @@ export default function Home() {
             <h2 style={{ color: "#ffffff", fontWeight: 800 }}>
               Our 3-Step Precision Workflow
             </h2>
-            <p style={{ color: "#dcdce8", fontSize: "17px" }}>From initial paint depth inspection to final delivery under inspection lights.</p>
+            <p style={{ color: "#dcdce8", fontSize: "17px" }}>From checking your vehicle to walking you through the completed work.</p>
           </div>
 
           <div className="process-grid">
             <div className="process-step">
               <div className="process-num">01</div>
-              <h3>Digital Inspection &amp; Decon</h3>
+              <h3>Vehicle Inspection</h3>
               <p>
-                We measure paint depth across all panels using ultrasonic gauges, identify hidden micro-scratches, and perform iron-fallout clay bar decontamination.
+                Tell us which service you need. We check your vehicle and discuss the scope, estimate, and turnaround with you.
               </p>
             </div>
             <div className="process-step">
               <div className="process-num">02</div>
-              <h3>Correction &amp; Protection Application</h3>
+              <h3>Service &amp; Installation</h3>
               <p>
-                Multi-stage dual action compounding removes 95%+ defects. We then install custom edge-wrapped TPU PPF or apply 10H ceramic coatings in our clean room.
+                We carry out the agreed work, from cleaning or polishing to fitting upgrades, repairing damage, or servicing the vehicle.
               </p>
             </div>
             <div className="process-step">
               <div className="process-num">03</div>
-              <h3>Infrared Curing &amp; VIP Handover</h3>
+              <h3>Final Check &amp; Handover</h3>
               <p>
-                Coatings are IR-baked for maximum hardness. We conduct a 50-point quality audit under multi-angle lighting before handing over your keys with a warranty card.
+                We check the completed work and explain any care instructions or follow-up before you collect your car.
               </p>
             </div>
           </div>
@@ -316,7 +316,7 @@ export default function Home() {
               Book Your Car&#39;s <span className="text-gradient-red">Transformation</span>
             </h2>
             <p>
-              Whether you need full body PPF protection, a 10H ceramic coating package, or deep interior restoration in Vadodara, our master detailers are ready.
+              Choose a service and share your vehicle details for a quote from our Vadodara studio.
             </p>
             <ul style={{ marginTop: 30 }}>
               <li>

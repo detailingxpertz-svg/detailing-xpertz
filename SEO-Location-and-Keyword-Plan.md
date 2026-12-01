@@ -394,7 +394,7 @@ The local build generates 944 service-and-area pages, 55 area overviews, and one
 The area overviews and service-and-area pages use draft guides and carry `noindex, follow` until reviewed. Add area-specific copy and media using the `editorialPages` entries in `lib/area-content.ts`, keyed by public pathname. Set `index: true` for a reviewed page when it is ready for indexing. Store approved photos, clips, posters, and caption tracks under `public/` and reference their public paths. Example entry:
 
 ```ts
-"/areas/anand/ppf": {
+"/ppf-in-anand/": {
   media: {
     images: [{ src: "/area-media/anand-ppf.jpg", alt: "Paint protection film on the front bumper" }],
     video: {
