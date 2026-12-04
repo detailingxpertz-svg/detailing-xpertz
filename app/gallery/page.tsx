@@ -1,3 +1,4 @@
+import SeatCoverPortfolio from "@/components/SeatCoverPortfolio";
 import Image from "next/image";
 import Link from "next/link";
 import { BRAND_NAME, PHONE, WHATSAPP_HREF } from "@/lib/data";
@@ -63,7 +64,10 @@ export default function GalleryPage() {
           <p style={{ maxWidth: 700, margin: "0 auto", fontSize: "18px" }}>
             Experience the mirror gloss, wrapped edges, and showroom perfection delivered by {BRAND_NAME}. Every project is protected with pride and precision.
           </p>
+          <a href="#seat-covers" className="btn outline" style={{ marginTop: 20 }}>View Seat Covers</a>
         </div>
+
+        <SeatCoverPortfolio />
 
         <div className="gallery-grid" style={{ maxWidth: 1780, margin: "0 auto", padding: "0 24px" }}>
           {galleryImages.map((src, i) => (

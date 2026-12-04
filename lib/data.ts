@@ -55,7 +55,7 @@ export const services = [
     title: "Paint Protection Film (PPF)",
     tagline: "Clear protection against everyday road wear",
     desc: "Paint protection film helps guard painted panels against stone chips, light scratches, and road debris.",
-    img: "ppf-paint-protection-film.jpg",
+    img: "service-card-ppf.jpg",
     video: "elite-detailing-website-video-ppf-services.mp4",
   },
   {
@@ -71,7 +71,7 @@ export const services = [
     title: "Car Accessories",
     tagline: "Practical upgrades for your car",
     desc: "Explore accessories based on your vehicle model, fitment requirements, and how you use your car.",
-    img: "section-bg-facility.jpg",
+    img: "service-card-accessories.jpg",
     video: null,
   },
   {
@@ -79,7 +79,7 @@ export const services = [
     title: "Lighting Solutions",
     tagline: "Lighting upgrades matched to your vehicle",
     desc: "Discuss lighting options for your vehicle and confirm compatibility before installation.",
-    img: "section-bg-facility.jpg",
+    img: "service-card-lighting.jpg",
     video: null,
   },
   {
@@ -87,7 +87,7 @@ export const services = [
     title: "Audio Upgrades",
     tagline: "Sound upgrades for your cabin",
     desc: "Discuss speaker and audio system upgrades based on your vehicle’s existing setup and listening preferences.",
-    img: "section-bg-facility.jpg",
+    img: "service-card-audio.jpg",
     video: null,
   },
   {
@@ -95,7 +95,7 @@ export const services = [
     title: "Interior Makeover",
     tagline: "Refresh the look and feel of your cabin",
     desc: "Explore options for updating the cabin’s materials, finishes, and overall appearance.",
-    img: "car-detailing.jpg",
+    img: "service-card-interior.jpg",
     video: null,
   },
   {
@@ -127,7 +127,7 @@ export const services = [
     title: "Car Wash",
     tagline: "Exterior cleaning for everyday buildup",
     desc: "An exterior wash removes road grime and dirt from the body and wheels.",
-    img: "waterless-car-wash-1.jpg",
+    img: "service-card-car-wash.jpg",
     video: null,
   },
   {

@@ -5,6 +5,7 @@ import { guideFor } from "@/lib/area-service-guides";
 import { servicePageSections } from "@/lib/service-page-content";
 import readingStyles from "@/app/areas/areas.module.css";
 import HeroWhatsAppForm from "@/components/HeroWhatsAppForm";
+import ServiceProjectVideos from "@/components/ServiceProjectVideos";
 import { BRAND_NAME, PHONE, PHONE_HREF, services, WHATSAPP_HREF } from "@/lib/data";
 
 interface Props {
@@ -120,6 +121,8 @@ export default async function ServiceDetailPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <ServiceProjectVideos service={service.slug} />
 
       <div className="wrap">
         <div className={readingStyles.reading} data-service-guide>
