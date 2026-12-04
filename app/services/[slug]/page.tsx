@@ -45,6 +45,7 @@ export default async function ServiceDetailPage({ params }: Props) {
             loop
             playsInline
             src={`/uploads/2025/06/${service.video}`}
+            poster={`/uploads/2025/06/${service.video.replace(/\.mp4$/i, ".poster.jpg")}`}
             style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
           />
         ) : (

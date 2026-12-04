@@ -17,6 +17,7 @@ export default function Home() {
           loop
           playsInline
           src="/video/homepage-hero.mp4"
+          poster="/video/homepage-hero.poster.jpg"
         />
         <div className="hero-vignette" />
 

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { CoveredVideo } from "./CoveredVideo";
 import ppfMedia from "@/lib/ppf-project-media.json";
 
 const audioAndInteriorClip = "/PORTFOLIO/Audio%20upgrades%F0%9F%91%87/IMG_1757.mp4";
@@ -35,16 +36,7 @@ const projects: Partial<Record<string, { title: string; videos: string[]; photos
 };
 
 export function ProjectVideo({ src, label }: { src: string; label: string }) {
-  return (
-    <video
-      aria-label={label}
-      controls
-      playsInline
-      preload="none"
-      src={src}
-      style={{ display: "block", width: "100%", maxWidth: 360, aspectRatio: "9 / 16", background: "#08080a" }}
-    />
-  );
+  return <CoveredVideo src={src} poster={src.replace(/\.mp4$/i, ".poster.jpg")} label={label} />;
 }
 
 export default function ServiceProjectVideos({ service }: { service: string }) {

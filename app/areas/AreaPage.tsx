@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { CoveredVideo } from "@/components/CoveredVideo";
 import Link from "next/link";
 import { areaDirections, areaPath, type Area, type Service } from "@/lib/areas";
 import { editorialPage, overviewSections, serviceSections } from "@/lib/area-content";
@@ -42,9 +43,13 @@ export function AreaMedia({ path, service }: { path: string; service?: Service }
         ))}
         {video && (
           <figure>
-            <video controls playsInline preload="none" src={video.src} poster={video.poster} aria-label={video.description ?? "Service video"}>
-              {video.captions && <track kind="captions" src={video.captions} srcLang="en" label="English" default />}
-            </video>
+            <CoveredVideo
+              src={video.src}
+              poster={video.poster ?? images[0]?.src ?? "/images/section-bg-facility.jpg"}
+              label={video.description ?? "Service video"}
+              captions={video.captions}
+              portrait={false}
+            />
             {video.description && <figcaption>{video.description}</figcaption>}
           </figure>
         )}
