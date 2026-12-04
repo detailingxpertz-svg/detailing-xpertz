@@ -16,7 +16,7 @@ export default function Home() {
           muted
           loop
           playsInline
-          src="/video/elite-detailing-website-video-home.mp4"
+          src="/video/homepage-hero.mp4"
         />
         <div className="hero-vignette" />
 
