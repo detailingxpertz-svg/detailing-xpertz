@@ -63,7 +63,7 @@ export const services = [
     title: "Garware Suncontrol Sun Film",
     tagline: "Comfort and glare reduction",
     desc: "Garware Suncontrol automotive window film helps reduce glare and heat. Ask about film options for your car.",
-    img: "window-tint.jpg",
+    img: "service-card-sun-film.jpg",
     video: "detailing-video-window-tint-merge.mp4",
   },
   {

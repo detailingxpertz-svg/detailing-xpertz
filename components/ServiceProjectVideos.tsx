@@ -5,6 +5,10 @@ const audioAndInteriorClip = "/PORTFOLIO/Audio%20upgrades%F0%9F%91%87/IMG_1757.m
 
 const projects: Partial<Record<string, { title: string; videos: string[]; photos?: string[] }>> = {
   ppf: { title: "Paint Protection Film Projects", ...ppfMedia },
+  "window-tint": {
+    title: "Sun Film Projects",
+    videos: ["sun-film-installation", "mercedes-sun-film", "bmw-x7-sun-film"].map((clip) => `/PORTFOLIO/sun-film/${clip}.mp4`),
+  },
   "car-wash": {
     title: "Car Wash Projects",
     videos: ["/PORTFOLIO/car-wash/car-wash.mp4"],
