@@ -1,0 +1,52 @@
+.guide {
+  display: grid;
+  gap: clamp(16px, 2vw, 28px);
+  margin: clamp(36px, 6vw, 88px) auto;
+  max-width: 1240px;
+}
+
+.guideSection {
+  display: grid;
+  align-items: start;
+  gap: clamp(16px, 3vw, 44px);
+  padding: clamp(20px, 3.4vw, 46px);
+  border: 1px solid var(--surface-border);
+  border-radius: 18px;
+  background: linear-gradient(135deg, #151518, #0d0d10 70%);
+}
+
+.guideSection h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.35rem, 2.25vw, 2rem);
+  line-height: 1.2;
+  text-wrap: pretty;
+}
+
+.guideSection h2::before {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 3px;
+  margin-bottom: 14px;
+  border-radius: 3px;
+  background: #ff3845;
+}
+
+.guideCopy {
+  display: grid;
+  gap: 1em;
+  max-width: 68ch;
+  color: #d2d2dd;
+  line-height: 1.75;
+}
+
+.guideCopy p {
+  margin: 0;
+}
+
+@media (min-width: 900px) {
+  .guideSection {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+}

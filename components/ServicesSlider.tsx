@@ -7,7 +7,7 @@ import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import { services } from "@/lib/data";
+import { GARWARE_RANGE_ROVER_TAG, serviceCoverImage, services } from "@/lib/data";
 
 export default function ServicesSlider() {
   return (
@@ -30,7 +30,14 @@ export default function ServicesSlider() {
         {services.map((s) => (
           <SwiperSlide key={s.slug}>
             <Link href={`/services/${s.slug}`} className="service-card">
-              <Image src={`/images/${s.img}`} alt={s.title} width={465} height={780} />
+              <Image
+                src={serviceCoverImage(s.slug)}
+                alt=""
+                width={900}
+                height={1510}
+                sizes="(min-width: 1600px) 20vw, (min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 87vw"
+              />
+              {s.slug === "window-tint" && <span className="project-credit project-credit-overlay">{GARWARE_RANGE_ROVER_TAG}</span>}
               <div className="content">
                 <span className="badge">DETAILING XPERTZ</span>
                 <h3>{s.title}</h3>

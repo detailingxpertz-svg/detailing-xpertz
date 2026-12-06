@@ -3,10 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { guideFor } from "@/lib/area-service-guides";
 import { servicePageSections } from "@/lib/service-page-content";
-import readingStyles from "@/app/areas/areas.module.css";
+import styles from "./service-page.module.css";
 import HeroWhatsAppForm from "@/components/HeroWhatsAppForm";
 import ServiceProjectVideos from "@/components/ServiceProjectVideos";
+import VehicleProjectCards from "@/components/VehicleProjectCards";
 import { BRAND_NAME, PHONE, PHONE_HREF, services, WHATSAPP_HREF } from "@/lib/data";
+import { getVehicleProjects } from "@/lib/vehicle-projects";
+import { getStudioMedia } from "@/lib/studio-media";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -25,7 +28,7 @@ export async function generateMetadata({ params }: Props) {
     title: `${service.title} in Vadodara | ${BRAND_NAME}`,
     description: `${service.desc} Book at ${BRAND_NAME} in Vasna–Bhayli, Vadodara.`,
     keywords: guideFor(service).terms.map((term) => `${term} in Vadodara`),
-    alternates: { canonical: `https://detailingxpertz.com/services/${service.slug}` },
+    alternates: { canonical: `/services/${service.slug}` },
   };
 }
 
@@ -34,29 +37,14 @@ export default async function ServiceDetailPage({ params }: Props) {
   const service = services.find((s) => s.slug === slug);
   if (!service) notFound();
 
+  const studioProject = getVehicleProjects(service.slug)[0];
+  const { hero, overview } = getStudioMedia(service.slug);
+
   return (
     <div className="service-page" style={{ paddingTop: 90 }}>
       {/* Hero Section */}
       <section className="service-hero" style={{ position: "relative", minHeight: "80vh", display: "flex", alignItems: "flex-end", overflow: "hidden", background: "#050507" }}>
-        {service.video ? (
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            src={`/uploads/2025/06/${service.video}`}
-            poster={`/uploads/2025/06/${service.video.replace(/\.mp4$/i, ".poster.jpg")}`}
-            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
-          />
-        ) : (
-          <Image
-            src={`/images/${service.img}`}
-            alt={service.title}
-            fill
-            priority
-            style={{ objectFit: "cover" }}
-          />
-        )}
+        <Image src={hero.photo} alt={hero.title} fill preload sizes="100vw" style={{ objectFit: "cover" }} />
 
         <div className="hero-vignette" />
 
@@ -113,9 +101,10 @@ export default async function ServiceDetailPage({ params }: Props) {
 
             <div style={{ position: "relative", height: "520px", borderRadius: "16px", overflow: "hidden", border: "1px solid var(--surface-border)", boxShadow: "0 20px 40px rgba(0,0,0,0.8)" }}>
               <Image
-                src={`/images/${service.img}`}
-                alt={service.title}
+                src={overview.photo}
+                alt={overview.title}
                 fill
+                sizes="(max-width: 800px) 100vw, 40vw"
                 style={{ objectFit: "cover" }}
               />
             </div>
@@ -123,14 +112,17 @@ export default async function ServiceDetailPage({ params }: Props) {
         </div>
       </section>
 
+      {studioProject && <div className="wrap"><VehicleProjectCards service={service.slug} /></div>}
       <ServiceProjectVideos service={service.slug} />
 
       <div className="wrap">
-        <div className={readingStyles.reading} data-service-guide>
+        <div className={styles.guide} data-service-guide>
           {servicePageSections(service).map(({ title, paragraphs }) => (
-            <section key={title}>
+            <section key={title} className={styles.guideSection}>
               <h2>{title}</h2>
-              {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              <div className={styles.guideCopy}>
+                {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              </div>
             </section>
           ))}
         </div>

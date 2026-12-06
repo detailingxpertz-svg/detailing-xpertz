@@ -1,6 +1,7 @@
 import { BRAND_NAME, EMAIL, PHONE } from "@/lib/data";
 
 export const metadata = {
+  alternates: { canonical: "/terms-conditions" },
   title: `Terms & Conditions | ${BRAND_NAME} Warranty Policy`,
   description: `Terms and conditions, service authorization and warranty policies at ${BRAND_NAME}.`,
 };

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { BRAND_NAME, EMAIL, PHONE } from "@/lib/data";
 
 export const metadata = {
+  alternates: { canonical: "/privacy-policy" },
   title: `Privacy Policy | ${BRAND_NAME}`,
   description: `Privacy Policy for ${BRAND_NAME} automotive detailing studio.`,
 };
@@ -34,6 +35,9 @@ export default function PrivacyPolicyPage() {
           <h3 style={{ color: "#fff", marginTop: 30 }}>4. Third-Party Sharing</h3>
           <p>
             We do not sell, rent, or trade your personal information to third parties. We may share vehicle warranty information with official film manufacturers (such as PPF warranty registries) solely for warranty validation.
+          </p>
+          <p>
+            When Google Analytics is enabled, it may use cookies to measure visits and how visitors navigate the website. We use those reports to understand which pages are used and improve the site.
           </p>
 
           <h3 style={{ color: "#fff", marginTop: 30 }}>5. Contact Us</h3>

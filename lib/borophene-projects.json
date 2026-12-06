@@ -1,0 +1,37 @@
+{
+  "videos": [
+    {
+      "title": "Toyota Fortuner · Borophene Coating",
+      "src": "/PORTFOLIO/borophene-coating/img_2288.mp4",
+      "photo": "/PORTFOLIO/borophene-coating/img_2288.cover.webp"
+    },
+    {
+      "title": "Hyundai SUV · Borophene Coating",
+      "src": "/PORTFOLIO/borophene-coating/img_6601.mp4",
+      "photo": "/PORTFOLIO/borophene-coating/img_6601.cover.webp"
+    },
+    {
+      "title": "Two-Tone SUV · Borophene Coating",
+      "src": "/PORTFOLIO/borophene-coating/img_7513.mp4",
+      "photo": "/PORTFOLIO/borophene-coating/img_7513.cover.webp"
+    }
+  ],
+  "photos": [
+    {
+      "title": "Toyota Fortuner · Rear-Panel Detailing",
+      "photo": "/PORTFOLIO/borophene-coating/toyota-rear-panel.webp"
+    },
+    {
+      "title": "Hyundai SUV · Finished Tailgate",
+      "photo": "/PORTFOLIO/borophene-coating/hyundai-tailgate.webp"
+    },
+    {
+      "title": "Two-Tone SUV · Finished Front End",
+      "photo": "/PORTFOLIO/borophene-coating/suv-front-end.webp"
+    },
+    {
+      "title": "Two-Tone SUV · Roof Preparation",
+      "photo": "/PORTFOLIO/borophene-coating/suv-roof-prep.webp"
+    }
+  ]
+}

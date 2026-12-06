@@ -3,32 +3,48 @@
 import { useRef, useState } from "react";
 import styles from "./CoveredVideo.module.css";
 
-export function CoveredVideo({ src, poster, label, captions, portrait = true }: {
+let activeProjectVideo: HTMLVideoElement | null = null;
+
+export function CoveredVideo({ src, poster, label, captions, coverTitle, credit, portrait = true }: {
   src: string;
   poster: string;
   label: string;
   captions?: string;
+  coverTitle?: string;
+  credit?: string;
   portrait?: boolean;
 }) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
 
   return (
-    <div className={portrait ? `${styles.player} ${styles.portrait}` : styles.player}>
+    <div className={`${styles.player}${portrait ? ` ${styles.portrait}` : ""}${coverTitle && !started ? ` ${styles.coverPreview}` : ""}`}>
       <video
         ref={videoRef}
         aria-label={label}
-        controls
+        controls={started || !coverTitle}
         playsInline
         preload="none"
         src={src}
         poster={poster}
         tabIndex={0}
+        onPlay={(event) => {
+          const current = event.currentTarget;
+          if (activeProjectVideo !== current) {
+            activeProjectVideo?.pause();
+            activeProjectVideo = current;
+          }
+        }}
+        onPause={(event) => {
+          if (activeProjectVideo === event.currentTarget) activeProjectVideo = null;
+        }}
         onPlaying={() => setStarted(true)}
         onEnded={() => setStarted(false)}
       >
         {captions && <track kind="captions" src={captions} srcLang="en" label="English" default />}
       </video>
+      {!started && coverTitle && <span className={styles.coverTitle} aria-hidden="true">{coverTitle}</span>}
+      {!started && credit && <span className="project-credit project-credit-overlay">{credit}</span>}
       {!started && (
         <button className={styles.play} type="button" aria-label={`Play ${label}`} onClick={async () => {
           const video = videoRef.current;

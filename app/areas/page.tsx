@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "Areas We Serve | Detailing Xpertz Vadodara",
   description: "Find automotive detailing, paint protection, upgrades and maintenance for Vadodara neighbourhoods and nearby towns. Book at our Vasna–Bhayli studio.",
   keywords: overviewKeywords("Vadodara"),
-  alternates: { canonical: "https://detailingxpertz.com/areas" },
+  alternates: { canonical: "/areas" },
 };
 
 export default function AreasPage() {

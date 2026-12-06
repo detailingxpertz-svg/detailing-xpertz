@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { SITE_URL } from "@/lib/data";
+
+const googleSiteVerification = process.env.GOOGLE_SITE_VERIFICATION?.trim();
+const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() ?? "";
+const analyticsEnabled = /^G-[A-Z0-9]+$/.test(measurementId);
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -11,6 +17,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  verification: googleSiteVerification ? { google: googleSiteVerification } : undefined,
   title: "Detailing Xpertz | Car Detailing, Upgrades & Service in Vadodara",
   description:
     "Book car coatings, PPF, Garware Suncontrol sun film, accessories, lighting and audio upgrades, bodywork, mechanical service, or cleaning in Vadodara.",
@@ -48,6 +56,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main>{children}</main>
         <Footer />
+        {analyticsEnabled && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} strategy="afterInteractive" />
+            <Script id="google-analytics" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag() { window.dataLayer.push(arguments); }
+                gtag('js', new Date());
+                gtag('config', ${JSON.stringify(measurementId)});
+              `}
+            </Script>
+          </>
+        )}
       </body>
     </html>
   );

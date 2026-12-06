@@ -3,8 +3,10 @@ import Link from "next/link";
 import HeroWhatsAppForm from "@/components/HeroWhatsAppForm";
 import { ADDRESS, BRAND_NAME, EMAIL, MAPS_URL, PHONE, PHONE_HREF, PHONE_SECONDARY, WHATSAPP_HREF } from "@/lib/data";
 import { MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
+import { getStudioMedia } from "@/lib/studio-media";
 
 export const metadata = {
+  alternates: { canonical: "/contact" },
   title: `Contact Us | ${BRAND_NAME} - Vadodara Detailing Studio`,
   description: `Contact ${BRAND_NAME} located at Vasna - Bhayli Road, Vadodara. Call ${PHONE} or message us on WhatsApp for a service quote.`,
 };
@@ -13,7 +15,7 @@ export default function ContactPage() {
   return (
     <div className="contact-page" style={{ paddingTop: 90 }}>
       {/* Top Banner & Form */}
-      <section style={{ position: "relative", minHeight: "85vh", paddingTop: "60px", paddingBottom: "100px", background: "url('/uploads/2025/03/contact-us-bg.jpg') center top/cover" }}>
+      <section style={{ position: "relative", minHeight: "85vh", paddingTop: "60px", paddingBottom: "100px", background: `url('${getStudioMedia().hero.photo}') center top/cover` }}>
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(135deg, rgba(5,5,5,0.85) 0%, rgba(10,10,14,0.95) 100%)" }} />
         
         <div className="wrap" style={{ position: "relative", zIndex: 2 }}>

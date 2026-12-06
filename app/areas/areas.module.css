@@ -8,6 +8,27 @@
   margin-bottom: 36px;
 }
 
+.projectHero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(22px, 4vw, 52px);
+  border-radius: 18px;
+}
+
+.projectBackdrop {
+  object-fit: cover;
+  z-index: -2;
+}
+
+.projectHero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #08080af5, #08080a86), linear-gradient(0deg, #08080aaf, transparent 66%);
+}
+
 .hero h1 {
   margin: 10px 0 16px;
   font-size: clamp(2.5rem, 6vw, 5rem);
@@ -96,8 +117,7 @@
   margin: 0;
 }
 
-.media img,
-.media video {
+.media img {
   display: block;
   width: 100%;
   height: auto;

@@ -1,8 +1,16 @@
-import Link from "next/link";
 import HeroWhatsAppForm from "@/components/HeroWhatsAppForm";
-import { ADDRESS, BRAND_NAME, MAPS_URL, PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/lib/data";
+import { BRAND_NAME, MAPS_URL, WHATSAPP_HREF } from "@/lib/data";
+
+const vipDirectMessage = `*VIP SLOT REQUEST | ${BRAND_NAME}*
+
+Hi, I’d like to request a VIP appointment. Could you share your next available slots?
+
+Vehicle:
+Service:
+Preferred date or time:`;
 
 export const metadata = {
+  alternates: { canonical: "/book-your-cars" },
   title: `Book Your Car's Detailing Slot | ${BRAND_NAME} Vadodara`,
   description: `Request an appointment for detailing, coatings, upgrades, bodywork, or vehicle maintenance at ${BRAND_NAME} in Vadodara.`,
 };
@@ -34,7 +42,7 @@ export default function BookPage() {
               <p style={{ fontSize: "13.5px", margin: "0 0 16px", color: "var(--muted)" }}>
                 Message our master detailers on WhatsApp with your vehicle model for immediate scheduling.
               </p>
-              <a href={WHATSAPP_HREF} target="_blank" rel="noreferrer" className="btn outline-red" style={{ padding: "8px 18px", fontSize: "11px" }}>
+              <a href={`${WHATSAPP_HREF}?text=${encodeURIComponent(vipDirectMessage)}`} target="_blank" rel="noreferrer" className="btn outline-red" style={{ padding: "8px 18px", fontSize: "11px" }}>
                 WHATSAPP DIRECT →
               </a>
             </div>
@@ -58,7 +66,7 @@ export default function BookPage() {
           {/* Centered WhatsApp Lead Form */}
           <div style={{ display: "flex", justifyContent: "center" }}>
             <div style={{ width: "100%", maxWidth: "560px" }}>
-              <HeroWhatsAppForm />
+              <HeroWhatsAppForm vipBooking />
             </div>
           </div>
         </div>

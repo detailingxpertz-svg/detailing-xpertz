@@ -261,7 +261,7 @@ p { margin: 0 0 1.2em; color: var(--muted); }
 .hero p strong { color: #fff; font-weight: 600; }
 .hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 
-/* ---------- Badges strip (Strict Single Line Layout) ---------- */
+/* ---------- Homepage highlights ---------- */
 .brands-strip {
   background: #09090d;
   border-top: 1px solid rgba(229, 9, 20, 0.35);
@@ -271,19 +271,11 @@ p { margin: 0 0 1.2em; color: var(--muted); }
   z-index: 5;
 }
 .brands-strip-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: nowrap;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 1.4vw, 24px);
   width: 100%;
   max-width: 1720px;
-  margin: 0 auto;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-.brands-strip-inner::-webkit-scrollbar {
-  display: none;
 }
 .strip-item {
   display: inline-flex;
@@ -294,8 +286,8 @@ p { margin: 0 0 1.2em; color: var(--muted); }
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.1);
   font-size: 11px;
-  white-space: nowrap;
-  flex-shrink: 0;
+  text-align: center;
+  justify-content: center;
   text-transform: uppercase;
   letter-spacing: .05em;
   font-weight: 600;
@@ -311,7 +303,6 @@ p { margin: 0 0 1.2em; color: var(--muted); }
 .strip-item span {
   color: #ffffff;
   font-weight: 600;
-  font-size: 11px;
 }
 .strip-item svg {
   width: 14px;
@@ -319,10 +310,37 @@ p { margin: 0 0 1.2em; color: var(--muted); }
   flex-shrink: 0;
   filter: drop-shadow(0 0 5px rgba(229, 9, 20, 0.6));
 }
+@media (min-width: 901px) {
+  .brands-strip { padding: 22px 0; }
+  .strip-item {
+    gap: clamp(8px, 1vw, 15px);
+    min-height: 66px;
+    padding: 12px;
+    font-size: clamp(14px, 1.25vw, 19px);
+    line-height: 1.25;
+  }
+  .strip-item svg { width: clamp(22px, 2vw, 30px); height: auto; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .strip-item svg { animation: highlight-icon 2.2s ease-in-out 2; }
+  .strip-item:nth-child(2) svg { animation-delay: .14s; }
+  .strip-item:nth-child(3) svg { animation-delay: .28s; }
+  .strip-item:nth-child(4) svg { animation-delay: .42s; }
+}
+
+@keyframes highlight-icon {
+  0%, 65%, 100% { transform: none; }
+  30% {
+    transform: translateY(-3px) scale(1.13);
+    filter: drop-shadow(0 0 9px rgba(229, 9, 20, 0.85));
+  }
+}
+
 
 /* ---------- Services Slider ---------- */
 .services-section {
-  background: #0a0a0d url('/images/section-bg-black.jpg') center/cover;
+  background: linear-gradient(155deg, #141418, #0a0a0d 65%);
   padding: 100px 0 80px; position: relative;
 }
 .services-section::before {
@@ -385,6 +403,23 @@ p { margin: 0 0 1.2em; color: var(--muted); }
   font-weight: 700; color: #fff; background: var(--red); padding: 4px 10px; border-radius: 4px;
   margin-bottom: 12px;
 }
+.project-credit {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: #ffd84d;
+  color: #181103;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.project-credit-overlay {
+  position: absolute;
+  inset: 10px auto auto 10px;
+  z-index: 2;
+  pointer-events: none;
+}
 .service-card h3 { font-size: 24px; margin-bottom: 8px; line-height: 1.2; }
 .service-card p { font-size: 14px; margin-bottom: 12px; color: #c4c4d0; line-height: 1.4; }
 
@@ -426,7 +461,7 @@ p { margin: 0 0 1.2em; color: var(--muted); }
 /* ---------- Facility & Highlights ---------- */
 .facility-section {
   position: relative; padding: 130px 0; display: flex; align-items: center; justify-content: center;
-  text-align: center; background: #000 url('/images/section-bg-facility.jpg') center/cover fixed;
+  text-align: center; background: #000 url('/video/homepage-hero.poster.jpg') center/cover fixed;
 }
 .facility-section::before {
   content: ''; position: absolute; inset: 0;
@@ -465,7 +500,7 @@ p { margin: 0 0 1.2em; color: var(--muted); }
 
 /* ---------- Process Steps ---------- */
 .process-section {
-  background: #060608 url('/images/section-bg-black.jpg') center/cover;
+  background: #060608;
   padding: 110px 0;
   position: relative;
 }
@@ -514,7 +549,7 @@ p { margin: 0 0 1.2em; color: var(--muted); }
 
 /* ---------- Contact & Booking Form ---------- */
 .contact-section {
-  background: #08080a url('/images/section-bg-vehicles-size.jpg') center/cover;
+  background: #08080a;
   padding: 110px 0; position: relative;
 }
 .contact-section::before {

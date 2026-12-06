@@ -32,3 +32,26 @@
   border-block: 10px solid transparent;
   border-left: 16px solid white;
 }
+
+.coverTitle {
+  position: absolute;
+  inset: 0 0 auto;
+  padding: 20px 16px 34px;
+  background: linear-gradient(#09090cea, transparent);
+  color: white;
+  font-size: clamp(16px, 2vw, 23px);
+  font-weight: 700;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+.coverPreview {
+  border: 1px solid #ffffff24;
+  box-shadow: 0 10px 24px #0005;
+}
+.coverPreview video { object-fit: cover; }
+.coverPreview .coverTitle {
+  inset: auto 0 0;
+  padding: 52px 16px 18px;
+  background: linear-gradient(transparent, #08080bf2);
+}

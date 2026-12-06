@@ -1,0 +1,42 @@
+{
+  "videos": [
+    {
+      "title": "Tata Harrier · Dent Repair & Repainting",
+      "src": "/PORTFOLIO/denting-painting/img_3436.mp4",
+      "photo": "/PORTFOLIO/denting-painting/img_3436.cover.webp"
+    },
+    {
+      "title": "Kia Seltos · Bodywork & Paint Repair",
+      "src": "/PORTFOLIO/denting-painting/img_8833.mp4",
+      "photo": "/PORTFOLIO/denting-painting/img_8833.cover.webp"
+    },
+    {
+      "title": "Hyundai Grand i10 Nios · Full Repaint",
+      "src": "/PORTFOLIO/denting-painting/img_9190.mp4",
+      "photo": "/PORTFOLIO/denting-painting/img_9190.cover.webp"
+    },
+    {
+      "title": "Honda · Bodywork & Repainting",
+      "src": "/PORTFOLIO/denting-painting/img_9929.mp4",
+      "photo": "/PORTFOLIO/denting-painting/img_9929.cover.webp"
+    }
+  ],
+  "photos": [
+    {
+      "title": "Tata Harrier · Finished Side Panel",
+      "photo": "/PORTFOLIO/denting-painting/harrier-side-panel.webp"
+    },
+    {
+      "title": "Kia Seltos · After Paint Repair",
+      "photo": "/PORTFOLIO/denting-painting/seltos-after-repair.webp"
+    },
+    {
+      "title": "Hyundai Grand i10 Nios · Refinished Front Fender",
+      "photo": "/PORTFOLIO/denting-painting/grand-i10-front-fender.webp"
+    },
+    {
+      "title": "Honda · Finished Front End",
+      "photo": "/PORTFOLIO/denting-painting/honda-front-end.webp"
+    }
+  ]
+}

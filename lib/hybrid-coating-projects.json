@@ -1,0 +1,23 @@
+{
+  "videos": [
+    {
+      "title": "Ford Endeavour · Hybrid Coating",
+      "src": "/PORTFOLIO/hybrid-coating/img_3716.mp4",
+      "photo": "/PORTFOLIO/hybrid-coating/img_3716.cover.webp"
+    }
+  ],
+  "photos": [
+    {
+      "title": "Ford Endeavour · Front View",
+      "photo": "/PORTFOLIO/hybrid-coating/endeavour-front.webp"
+    },
+    {
+      "title": "Ford Endeavour · Rear Quarter",
+      "photo": "/PORTFOLIO/hybrid-coating/endeavour-rear-quarter.webp"
+    },
+    {
+      "title": "Ford Endeavour · Tailgate Finish",
+      "photo": "/PORTFOLIO/hybrid-coating/endeavour-tailgate.webp"
+    }
+  ]
+}

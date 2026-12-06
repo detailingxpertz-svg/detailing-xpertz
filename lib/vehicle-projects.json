@@ -1,0 +1,350 @@
+[
+  {
+    "slug": "toyota-fortuner",
+    "title": "Toyota Fortuner",
+    "hero": {
+      "photo": "/PORTFOLIO/projects/toyota-fortuner/hero.webp",
+      "title": "Finished black Toyota Fortuner outside the Detailing Xpertz studio"
+    },
+    "work": [
+      {
+        "service": "graphene-coating",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/projects/toyota-fortuner/project.mp4",
+            "poster": "/PORTFOLIO/projects/toyota-fortuner/video-cover.webp",
+            "title": "Toyota Fortuner · Graphene Coating"
+          }
+        ],
+        "before": [
+          {
+            "photo": "/PORTFOLIO/projects/toyota-fortuner/before-front-panel.webp",
+            "title": "Front panel before treatment"
+          }
+        ],
+        "preparation": [
+          {
+            "photo": "/PORTFOLIO/projects/toyota-fortuner/paint-correction.webp",
+            "title": "Paint correction under studio lights"
+          }
+        ],
+        "finished": [
+          {
+            "photo": "/PORTFOLIO/projects/toyota-fortuner/finished-front.webp",
+            "title": "Finished front three-quarter view"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/toyota-fortuner/finished-rear.webp",
+            "title": "Finished rear three-quarter view"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/toyota-fortuner/finished-grille.webp",
+            "title": "Front grille and paint finish"
+          }
+        ]
+      },
+      {
+        "service": "polishing",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/projects/toyota-fortuner/paint-correction.mp4",
+            "poster": "/PORTFOLIO/service-stills/polishing/photo-1.webp",
+            "title": "Toyota Fortuner · Paint Correction"
+          }
+        ],
+        "preparation": [
+          {
+            "photo": "/PORTFOLIO/service-stills/polishing/photo-1.webp",
+            "title": "Paint correction on the front panel"
+          },
+          {
+            "photo": "/PORTFOLIO/service-stills/polishing/photo-2.webp",
+            "title": "Checking the bonnet during correction"
+          },
+          {
+            "photo": "/PORTFOLIO/service-stills/polishing/photo-3.webp",
+            "title": "Close-up of machine polishing"
+          },
+          {
+            "photo": "/PORTFOLIO/service-stills/polishing/photo-4.webp",
+            "title": "Checking a polished panel under studio lights"
+          }
+        ],
+        "finished": []
+      },
+      {
+        "service": "ppf",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/ppf/img-0062.mp4",
+            "poster": "/PORTFOLIO/ppf/img-0062.poster.jpg",
+            "title": "Toyota Fortuner · Side-Panel Film Fitment"
+          },
+          {
+            "src": "/PORTFOLIO/ppf/img-0066.mp4",
+            "poster": "/PORTFOLIO/ppf/img-0066.poster.jpg",
+            "title": "Toyota Fortuner · Door and Wheel Arch Fitment"
+          },
+          {
+            "src": "/PORTFOLIO/ppf/img-0076.mp4",
+            "poster": "/PORTFOLIO/ppf/img-0076.poster.jpg",
+            "title": "Toyota Fortuner · Front-End Film Application"
+          },
+          {
+            "src": "/PORTFOLIO/ppf/img-0102.mp4",
+            "poster": "/PORTFOLIO/ppf/img-0102.poster.jpg",
+            "title": "Toyota Fortuner · Film Edge Detail"
+          },
+          {
+            "src": "/PORTFOLIO/ppf/img-0149.mp4",
+            "poster": "/PORTFOLIO/ppf/img-0149.poster.jpg",
+            "title": "Toyota Fortuner · Finished Front End"
+          },
+          {
+            "src": "/PORTFOLIO/ppf/img-0158.mp4",
+            "poster": "/PORTFOLIO/ppf/img-0158.poster.jpg",
+            "title": "Toyota Fortuner · Finished Exterior"
+          }
+        ],
+        "finished": [
+          {
+            "photo": "/PORTFOLIO/ppf/img-0216.jpg",
+            "title": "Finished exterior outside the studio"
+          },
+          {
+            "photo": "/PORTFOLIO/ppf/img-0214.jpg",
+            "title": "Finished front quarter in daylight"
+          },
+          {
+            "photo": "/PORTFOLIO/ppf/img-0215.jpg",
+            "title": "Front grille and bumper"
+          },
+          {
+            "photo": "/PORTFOLIO/ppf/img-0202.jpg",
+            "title": "Front wheel arch and fender"
+          },
+          {
+            "photo": "/PORTFOLIO/ppf/img-0198.jpg",
+            "title": "Close-up of the front grille"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "skoda-kylaq-ceramic-coating",
+    "title": "Škoda Kylaq",
+    "hero": {
+      "photo": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/finished-front-quarter.webp",
+      "title": "Finished green Škoda Kylaq outside the studio"
+    },
+    "work": [
+      {
+        "service": "ceramic",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/project.mp4",
+            "poster": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/video-cover.webp",
+            "title": "Škoda Kylaq · Ceramic Coating"
+          }
+        ],
+        "preparation": [
+          {
+            "photo": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/foam-wash.webp",
+            "title": "Foam wash on the front end"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/bonnet-work.webp",
+            "title": "Work on the bonnet"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/tailgate-work.webp",
+            "title": "Detail work around the tailgate"
+          }
+        ],
+        "finished": [
+          {
+            "photo": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/finished-front-quarter.webp",
+            "title": "Finished front three-quarter view"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/skoda-kylaq-ceramic-coating/finished-rear.webp",
+            "title": "Finished rear view"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mahindra-suv-ceramic-coating",
+    "title": "Mahindra SUV",
+    "hero": {
+      "photo": "/PORTFOLIO/projects/mahindra-suv-ceramic-coating/finished-front.webp",
+      "title": "White Mahindra SUV after ceramic coating"
+    },
+    "work": [
+      {
+        "service": "ceramic",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/projects/mahindra-suv-ceramic-coating/project.mp4",
+            "poster": "/PORTFOLIO/projects/mahindra-suv-ceramic-coating/video-cover.webp",
+            "title": "Mahindra SUV · Ceramic Coating"
+          }
+        ],
+        "preparation": [
+          {
+            "photo": "/PORTFOLIO/projects/mahindra-suv-ceramic-coating/front-bumper-work.webp",
+            "title": "Detail work on the front bumper"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/mahindra-suv-ceramic-coating/glass-coating.webp",
+            "title": "Coating work on the side glass"
+          }
+        ],
+        "finished": [
+          {
+            "photo": "/PORTFOLIO/projects/mahindra-suv-ceramic-coating/finished-front.webp",
+            "title": "Finished front three-quarter view"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/mahindra-suv-ceramic-coating/finished-headlamp.webp",
+            "title": "Finished headlamp and front panel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hyundai-sedan-graphene-coating",
+    "title": "Hyundai Sedan",
+    "hero": {
+      "photo": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/finished-side.webp",
+      "title": "Dark Hyundai sedan after graphene coating"
+    },
+    "work": [
+      {
+        "service": "graphene-coating",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/project.mp4",
+            "poster": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/video-cover.webp",
+            "title": "Hyundai Sedan · Graphene Coating"
+          }
+        ],
+        "preparation": [
+          {
+            "photo": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/paint-inspection.webp",
+            "title": "Paint under studio inspection lights"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/paint-correction.webp",
+            "title": "Machine polishing the paint"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/rear-panel-work.webp",
+            "title": "Working on the rear panel"
+          }
+        ],
+        "finished": [
+          {
+            "photo": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/finished-side.webp",
+            "title": "Finished side profile in daylight"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/hyundai-sedan-graphene-coating/finished-front.webp",
+            "title": "Finished front view"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "black-suv-graphene-coating",
+    "title": "Black SUV",
+    "hero": {
+      "photo": "/PORTFOLIO/projects/black-suv-graphene-coating/finished-side.webp",
+      "title": "Black SUV after graphene coating"
+    },
+    "work": [
+      {
+        "service": "graphene-coating",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/projects/black-suv-graphene-coating/project.mp4",
+            "poster": "/PORTFOLIO/projects/black-suv-graphene-coating/video-cover.webp",
+            "title": "Black SUV · Graphene Coating"
+          }
+        ],
+        "preparation": [
+          {
+            "photo": "/PORTFOLIO/projects/black-suv-graphene-coating/door-polishing.webp",
+            "title": "Machine polishing the door panel"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/black-suv-graphene-coating/bonnet-work.webp",
+            "title": "Detail work on the bonnet"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/black-suv-graphene-coating/side-panel-work.webp",
+            "title": "Working on the exterior panel"
+          }
+        ],
+        "finished": [
+          {
+            "photo": "/PORTFOLIO/projects/black-suv-graphene-coating/finished-rear-quarter.webp",
+            "title": "Finished rear quarter and wheel"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/black-suv-graphene-coating/finished-side.webp",
+            "title": "Finished side profile in daylight"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mercedes-benz-sedan-graphene-coating",
+    "title": "Mercedes-Benz Sedan",
+    "hero": {
+      "photo": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/finished-front-quarter.webp",
+      "title": "Finished silver Mercedes-Benz sedan outside the studio"
+    },
+    "work": [
+      {
+        "service": "graphene-coating",
+        "videos": [
+          {
+            "src": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/project.mp4",
+            "poster": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/video-cover.webp",
+            "title": "Mercedes-Benz Sedan · Graphene Coating"
+          }
+        ],
+        "preparation": [
+          {
+            "photo": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/bonnet-correction.webp",
+            "title": "Paint correction on the bonnet"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/side-panel-work.webp",
+            "title": "Work on the side panel"
+          }
+        ],
+        "finished": [
+          {
+            "photo": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/finished-front-quarter.webp",
+            "title": "Finished front three-quarter view"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/finished-wheel-and-fender.webp",
+            "title": "Finished front wheel and fender"
+          },
+          {
+            "photo": "/PORTFOLIO/projects/mercedes-benz-sedan-graphene-coating/finished-grille.webp",
+            "title": "Finished grille and bonnet"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "car-wash": [
+    {
+      "photo": "/PORTFOLIO/service-stills/car-wash/photo-1.webp",
+      "title": "Exterior at the start of the wash"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/car-wash/photo-2.webp",
+      "title": "Wheel cleaning"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/car-wash/photo-3.webp",
+      "title": "Hand wash on the body"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/car-wash/photo-4.webp",
+      "title": "Rear exterior rinse"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/car-wash/photo-5.webp",
+      "title": "Finished Mercedes-Benz front end"
+    }
+  ],
+  "window-tint": [
+    {
+      "photo": "/PORTFOLIO/service-stills/window-tint/photo-1.webp",
+      "title": "BMW X7 sun film project"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/window-tint/photo-2.webp",
+      "title": "BMW X7 side glass"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/window-tint/photo-3.webp",
+      "title": "Mercedes-Benz rear glass during installation"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/window-tint/photo-4.webp",
+      "title": "Sun film installation on the Range Rover",
+      "credit": "Hardik Pandya"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/window-tint/photo-5.webp",
+      "title": "Range Rover with finished sun film",
+      "credit": "Hardik Pandya"
+    }
+  ],
+  "lighting-solution": [
+    {
+      "photo": "/PORTFOLIO/service-stills/lighting-solution/photo-1.webp",
+      "title": "Light beam in the parking bay"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/lighting-solution/photo-2.webp",
+      "title": "Lighting installation work"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/lighting-solution/photo-3.webp",
+      "title": "Auxiliary lights switched on"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/lighting-solution/photo-4.webp",
+      "title": "Front-end lighting fitment"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/lighting-solution/photo-5.webp",
+      "title": "Night-time beam demonstration"
+    }
+  ],
+  "interior-makeover": [
+    {
+      "photo": "/PORTFOLIO/service-stills/interior-makeover/photo-1.webp",
+      "title": "Tan front upholstery"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/interior-makeover/photo-2.webp",
+      "title": "Tata steering wheel and dashboard"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/interior-makeover/photo-3.webp",
+      "title": "Red rear upholstery"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/interior-makeover/photo-4.webp",
+      "title": "Red front seats and console"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/interior-makeover/photo-5.webp",
+      "title": "Škoda Kushaq rear seat covers"
+    }
+  ],
+  "audio-upgradation": [
+    {
+      "photo": "/PORTFOLIO/service-stills/audio-upgradation/photo-1.webp",
+      "title": "JL Audio component speakers"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/audio-upgradation/photo-2.webp",
+      "title": "In-car audio setup"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/audio-upgradation/photo-3.webp",
+      "title": "Dashboard audio display"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/audio-upgradation/photo-4.webp",
+      "title": "Vehicle from the audio upgrade project"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/audio-upgradation/photo-5.webp",
+      "title": "Toyota Fortuner audio demonstration"
+    }
+  ],
+  "polishing": [
+    {
+      "photo": "/PORTFOLIO/service-stills/polishing/photo-1.webp",
+      "title": "Paint correction on the front panel"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/polishing/photo-2.webp",
+      "title": "Checking the bonnet during correction"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/polishing/photo-3.webp",
+      "title": "Close-up of machine polishing"
+    },
+    {
+      "photo": "/PORTFOLIO/service-stills/polishing/photo-4.webp",
+      "title": "Checking a polished panel under studio lights"
+    }
+  ]
+}

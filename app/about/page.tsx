@@ -1,8 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ADDRESS, BRAND_NAME, MAPS_URL, PHONE, PHONE_HREF, services, WHATSAPP_HREF } from "@/lib/data";
+import { ADDRESS, BRAND_NAME, GARWARE_RANGE_ROVER_TAG, MAPS_URL, PHONE, PHONE_HREF, serviceCoverImage, services, WHATSAPP_HREF } from "@/lib/data";
+import { getStudioMedia } from "@/lib/studio-media";
 
 export const metadata = {
+  alternates: { canonical: "/about" },
   title: `About Us | ${BRAND_NAME} - Luxury Car Detailing Studio`,
   description: `Explore car detailing, paint protection, upgrades, bodywork, and maintenance at ${BRAND_NAME} in Vadodara.`,
 };
@@ -14,7 +16,7 @@ export default function AboutPage() {
       <section style={{ position: "relative", minHeight: "75vh", display: "flex", alignItems: "center" }}>
         <div style={{ position: "absolute", inset: 0, zIndex: 0 }}>
           <Image
-            src="/uploads/2025/03/about-us.jpg"
+            src={getStudioMedia().hero.photo}
             alt={`About ${BRAND_NAME}`}
             fill
             priority
@@ -80,7 +82,7 @@ export default function AboutPage() {
             Explore paint protection, detailing, upgrades, bodywork, and vehicle maintenance.
           </p>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "28px", textAlign: "left" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 320px), 1fr))", gap: "28px", textAlign: "left" }}>
             {services.map((s) => (
               <div
                 key={s.slug}
@@ -98,12 +100,13 @@ export default function AboutPage() {
                 <div>
                   <div style={{ width: "100%", height: "220px", position: "relative", marginBottom: "22px", borderRadius: "12px", overflow: "hidden", border: "1px solid rgba(255,255,255,0.08)" }}>
                     <Image
-                      src={`/images/${s.img}`}
-                      alt={s.title}
+                      src={serviceCoverImage(s.slug)}
+                      alt=""
                       fill
-                      sizes="(max-width: 768px) 100vw, 380px"
+                      sizes="(min-width: 1400px) 375px, (min-width: 1064px) calc((100vw - 278px) / 3), (min-width: 716px) calc((100vw - 192px) / 2), calc(100vw - 106px)"
                       style={{ objectFit: "cover" }}
                     />
+                    {s.slug === "window-tint" && <span className="project-credit project-credit-overlay">{GARWARE_RANGE_ROVER_TAG}</span>}
                   </div>
                   <h3 style={{ fontSize: "22px", marginBottom: "10px" }}>{s.title}</h3>
                   <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.5, marginBottom: "20px" }}>
