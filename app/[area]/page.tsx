@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { areas, areaPath, getArea, getAreaService } from "@/lib/areas";
-import { services } from "@/lib/data";
+import { areaPagePaths, areaPath, getArea, getAreaService } from "@/lib/areas";
 import AreaServicePage, { areaServiceMetadata } from "@/app/areas/AreaServicePage";
-import { editorialPage, overviewKeywords } from "@/lib/area-content";
+import { overviewKeywords } from "@/lib/area-content";
 import { AreaActions, AreaFooter, AreaMedia, AreaReading } from "@/app/areas/AreaPage";
 import { getStudioMedia } from "@/lib/studio-media";
 import styles from "@/app/areas/areas.module.css";
@@ -12,10 +11,7 @@ import styles from "@/app/areas/areas.module.css";
 type Props = { params: Promise<{ area: string }> };
 
 export function generateStaticParams() {
-  return areas.flatMap((area) => [
-    ...(area.overview ? [{ area: area.slug }] : []),
-    ...services.map((service) => ({ area: areaPath(area, service).slice(1, -1) })),
-  ]);
+  return areaPagePaths().map((path) => ({ area: path.slice(1).replace(/\/$/, "") }));
 }
 
 async function getPage(params: Props["params"]) {
@@ -36,7 +32,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: `Explore car detailing, paint protection, upgrades and maintenance for ${area.name} drivers. Book at the Vasna–Bhayli studio in Vadodara.`,
     keywords: overviewKeywords(area.name),
     alternates: { canonical: path },
-    robots: { index: editorialPage(path)?.index === true, follow: true },
   };
 }
 

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import HeroWhatsAppForm from "@/components/HeroWhatsAppForm";
 import { areaPath, type Area, type Service } from "@/lib/areas";
-import { editorialPage, localKeywords } from "@/lib/area-content";
+import { localKeywords } from "@/lib/area-content";
 import { getStudioMedia } from "@/lib/studio-media";
 import { AreaActions, AreaFooter, AreaMedia, AreaReading } from "@/app/areas/AreaPage";
 import styles from "@/app/areas/areas.module.css";
@@ -13,7 +13,6 @@ export function areaServiceMetadata(area: Area, service: Service) {
     description: `Explore ${service.title.toLowerCase()} for ${area.name} drivers, including quote factors and booking at our Vadodara studio.`,
     keywords: localKeywords(area, service),
     alternates: { canonical: path },
-    robots: { index: editorialPage(path)?.index === true, follow: true },
   };
 }
 

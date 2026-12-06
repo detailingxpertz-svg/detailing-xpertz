@@ -28,6 +28,13 @@ export function areaPath(area: Area, service?: Service) {
   return service ? `/${service.slug}-in-${area.slug}/` : `/${area.slug}`;
 }
 
+export function areaPagePaths() {
+  return areas.flatMap((area) => [
+    ...(area.overview ? [areaPath(area)] : []),
+    ...services.map((service) => areaPath(area, service)),
+  ]);
+}
+
 export function getArea(slug: string) {
   return areas.find((area) => area.slug === slug);
 }

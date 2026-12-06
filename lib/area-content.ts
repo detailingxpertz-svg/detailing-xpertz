@@ -13,12 +13,11 @@ export type AreaMedia = {
 type EditorialPage = {
   sections?: Section[];
   media?: AreaMedia;
-  index?: true;
 };
 
 // Keys are the public pathname, such as "/ppf-in-anand/".
 const editorialPages: Record<string, EditorialPage> = {
-  "/ceramic-in-bhayli/": { sections: bhayliCeramic, index: true },
+  "/ceramic-in-bhayli/": { sections: bhayliCeramic },
 };
 
 export function editorialPage(path: string) {
