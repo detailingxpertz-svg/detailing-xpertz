@@ -12,7 +12,7 @@ export const MAPS_URL = "https://maps.google.com/?q=Detailing+Xpertz+Vasna+Road+
 export const GARWARE_RANGE_ROVER_TAG = "Hardik Pandya";
 
 export function serviceCoverImage(slug: string) {
-  return `/images/service-cards/${slug === "polishing" ? "polishing-studio" : slug}.webp`;
+  return `/images/service-cards/${slug === "polishing" ? "polishing-studio" : slug === "ppf" ? "ppf-technician-enhanced" : slug === "car-accessories" ? "car-accessories-display-enhanced" : slug === "audio-upgradation" ? "audio-upgradation-woofer-enhanced" : slug === "interior-makeover" ? "interior-makeover-red-enhanced" : slug}.webp`;
 }
 
 export const services = [
