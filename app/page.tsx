@@ -1,29 +1,45 @@
 import { Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import HomeHeroMedia from "@/components/HomeHeroMedia";
 import ServicesSlider from "@/components/ServicesSlider";
 import HeroWhatsAppForm from "@/components/HeroWhatsAppForm";
 import VehicleProjectCards from "@/components/VehicleProjectCards";
 
-import { ADDRESS, BRAND_NAME, EMAIL, MAPS_URL, PHONE, PHONE_HREF, REVIEWS, WHATSAPP_HREF } from "@/lib/data";
+import { ADDRESS, BRAND_NAME, EMAIL, MAPS_URL, PHONE, PHONE_HREF, REVIEWS, SITE_URL, WHATSAPP_HREF } from "@/lib/data";
 
 export const metadata = {
+  title: "Car Detailing & Car Wash in Vadodara | Detailing Xpertz",
+  description: "Book car wash, car detailing, ceramic coating, PPF and car accessories at Detailing Xpertz on Vasna–Bhayli Road near Gotri, Vadodara. Request a quote or directions.",
   alternates: { canonical: "/" },
+};
+
+const localBusiness = {
+  "@context": "https://schema.org",
+  "@type": "AutomotiveBusiness",
+  "@id": `${SITE_URL}/#studio`,
+  name: BRAND_NAME,
+  url: SITE_URL,
+  image: `${SITE_URL}/images/logo-white.png`,
+  email: EMAIL,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Gopal Nagar, Vasna–Bhayli Main Road, opposite HP Petrol Pump, near Nilamber Circle",
+    addressLocality: "Vadodara",
+    addressRegion: "Gujarat",
+    addressCountry: "IN",
+  },
+  areaServed: [{ "@type": "City", name: "Vadodara" }, { "@type": "Place", name: "Gotri, Vadodara" }],
+  hasMap: MAPS_URL,
 };
 
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusiness).replace(/</g, "\\u003c") }} />
       {/* HERO SECTION WITH APPLE GLASS LEAD FORM */}
       <section className="hero">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          src="/video/homepage-hero.mp4"
-          poster="/video/homepage-hero.poster.jpg"
-        />
+        <HomeHeroMedia />
         <div className="hero-vignette" />
 
         <div className="hero-content">
@@ -119,6 +135,12 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="wrap" style={{ paddingTop: 36, paddingBottom: 36 }}>
+        <h2 style={{ fontSize: "clamp(24px, 3vw, 38px)" }}>Looking for car detailing near Gotri?</h2>
+        <p>Visit our Vasna–Bhayli Road workshop near Nilamber Circle for car washing, interior cleaning, paint protection and accessories. Explore the local service guide for directions and quotes.</p>
+        <Link href="/gotri" className="btn outline-red">CAR CARE NEAR GOTRI</Link>
+      </section>
+
       {/* RECENT WORK GALLERY */}
       <section className="recent" style={{ background: "#050507", padding: "110px 0 80px" }}>
         <div className="wrap" style={{ textAlign: "center", marginBottom: 50 }}>
@@ -151,7 +173,7 @@ export default function Home() {
             <h2>
               What Car Enthusiasts <span className="text-gradient-red">Say About Us</span>
             </h2>
-            <p>Rated 5.0 Stars by luxury vehicle owners across Vadodara &amp; Gujarat.</p>
+            <p>Read customer feedback and current ratings on our Google Business Profile.</p>
           </div>
 
           <div className="reviews-grid">

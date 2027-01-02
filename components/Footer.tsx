@@ -38,6 +38,7 @@ export default function Footer() {
               <li><Link href="/">Home</Link></li>
               <li><Link href="/about">About Us</Link></li>
               <li><Link href="/areas">Areas We Serve</Link></li>
+              <li><Link href="/gotri">Car Care near Gotri</Link></li>
               <li><Link href="/gallery">Gallery / Projects</Link></li>
               <li><Link href="/contact">Contact Studio</Link></li>
               <li><Link href="/book-your-cars">Book Inspection</Link></li>

@@ -1,5 +1,6 @@
 import { type Area, type Service } from "./areas";
 import { bhayliCeramic } from "./area-editorial/bhayli-ceramic";
+import { gotriOverview, gotriPriority, gotriServiceSections } from "./area-editorial/gotri";
 import { guideFor } from "./area-service-guides";
 import { ADDRESS, services } from "./data";
 
@@ -18,6 +19,8 @@ type EditorialPage = {
 // Keys are the public pathname, such as "/ppf-in-anand/".
 const editorialPages: Record<string, EditorialPage> = {
   "/ceramic-in-bhayli/": { sections: bhayliCeramic },
+  "/gotri": { sections: gotriOverview },
+  ...Object.fromEntries(gotriPriority.map((slug) => [`/${slug}-in-gotri/`, { sections: gotriServiceSections(slug) }])),
 };
 
 export function editorialPage(path: string) {

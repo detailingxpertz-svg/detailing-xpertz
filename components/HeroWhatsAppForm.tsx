@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { BRAND_NAME, services, WHATSAPP_HREF } from "@/lib/data";
+import { sendContactEvent } from "@/lib/contact-analytics";
 
 export default function HeroWhatsAppForm({
   initialService = services[0].title,
@@ -36,6 +37,7 @@ Requirement / Car: ${notes.trim() || "N/A"}
 
 Sent via the detailingxpertz.com quote form`;
 
+    sendContactEvent("quote_whatsapp_open", { source: "quote_form", service, booking_type: vipBooking ? "appointment" : "quote" });
     window.open(`${WHATSAPP_HREF}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
   };
 

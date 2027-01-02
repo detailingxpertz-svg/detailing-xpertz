@@ -25,7 +25,7 @@ export default function ContactPage() {
               Contact <span className="text-gradient-red">{BRAND_NAME}</span>
             </h1>
             <p style={{ maxWidth: 650, margin: "0 auto", fontSize: "18px" }}>
-              Get in touch for a quote, to discuss options for your vehicle, or to arrange a drop-off at our Vadodara studio.
+              Get in touch for a quote, to discuss options for your vehicle, or to arrange a drop-off at our Vadodara studio. Travelling from Gotri? <Link href="/gotri">See our Gotri car care guide.</Link>
             </p>
           </div>
 

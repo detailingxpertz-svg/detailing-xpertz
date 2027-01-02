@@ -8,7 +8,7 @@ export const PHONE_HREF = "tel:+919274557932";
 export const WHATSAPP_HREF = "https://wa.me/919274557932";
 export const EMAIL = "contact@detailingxpertz.com";
 export const ADDRESS = "Plot No. 10/11, Vasna - Bhayli Main Road, Opp. HP Petrol Pump, Near Nilamber Circle, Vasna, Vadodara, Gujarat 391410";
-export const MAPS_URL = "https://maps.google.com/?q=Detailing+Xpertz+Vasna+Road+Vadodara";
+export const MAPS_URL = "https://www.google.com/maps/place/Detailing+Xpertz/data=!4m2!3m1!1s0x395fc981786979f3:0xd56626e5f2cb210c";
 export const GARWARE_RANGE_ROVER_TAG = "Hardik Pandya";
 
 export function serviceCoverImage(slug: string) {
